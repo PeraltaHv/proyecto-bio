@@ -131,103 +131,113 @@ export default function Home() {
         </div>
       </section>
 
-      {/* PLANES */}
-      <section className="max-w-7xl mx-auto px-6 pb-28">
-        <div className="text-center mb-14">
-          <h2 className="text-5xl font-black mb-4">Planes</h2>
+     {/* PLANES */}
+<section className="max-w-7xl mx-auto px-6 pb-28">
+  <div className="text-center mb-14">
+    <h2 className="text-5xl font-black mb-4">Planes</h2>
 
-          <p className="text-white/60 text-xl">
-            Elegí el plan ideal para mostrar tu marca de manera profesional.
-          </p>
+    <p className="text-white/60 text-xl">
+      Elegí el plan ideal para mostrar tu marca de manera profesional.
+    </p>
+  </div>
+
+  <div className="grid md:grid-cols-2 gap-8">
+    {/* PLAN BASICO */}
+    <div className="bg-white/5 border border-white/10 rounded-3xl p-10">
+      <div className="mb-6">
+        <h3 className="text-4xl font-black mb-2">Básico</h3>
+
+        <p className="text-white/60">Ideal para comenzar.</p>
+      </div>
+
+      <div className="mb-8">
+        <div className="flex items-baseline gap-2">
+          <span className="text-6xl font-black">$7.900</span>
+          <span className="text-white/60 text-xl font-semibold">/ mes</span>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8">
-          {/* PLAN BASICO */}
-          <div className="bg-white/5 border border-white/10 rounded-3xl p-10">
-            <div className="mb-6">
-              <h3 className="text-4xl font-black mb-2">Básico</h3>
+        <p className="text-green-400 mt-2 font-semibold">
+          Suscripción mensual · Sin contrato largo
+        </p>
+      </div>
 
-              <p className="text-white/60">Ideal para comenzar.</p>
-            </div>
-
-            <div className="mb-8">
-              <span className="text-6xl font-black">$9.000</span>
-
-              <p className="text-green-400 mt-2 font-semibold">Pago único</p>
-            </div>
-
-            <div className="space-y-4 text-white/75">
-              <div className="flex items-center gap-3">
-                <Check className="text-green-400" />
-                Hasta 5 links personalizados
-              </div>
-
-              <div className="flex items-center gap-3">
-                <Check className="text-green-400" />
-                Diseño moderno
-              </div>
-
-              <div className="flex items-center gap-3">
-                <Check className="text-green-400" />
-                Optimizado para celulares
-              </div>
-              <div className="flex items-center gap-3">
-                <Check className="text-green-400" />
-                Entrega rápida
-              </div>
-            </div>
-          </div>
-
-          {/* PLAN PREMIUM */}
-          <div className="bg-gradient-to-b from-purple-500/10 to-pink-500/10 border border-purple-500/30 rounded-3xl p-10 relative overflow-hidden">
-            <div className="absolute top-4 right-4 bg-green-500 text-black px-4 py-1 rounded-full text-sm font-bold">
-              MÁS ELEGIDO
-            </div>
-
-            <div className="mb-6">
-              <h3 className="text-4xl font-black mb-2">Premium</h3>
-
-              <p className="text-white/60">
-                Para marcas y negocios que quieren destacar.
-              </p>
-            </div>
-
-            <div className="mb-8">
-              <span className="text-6xl font-black">$15.000</span>
-
-              <p className="text-green-400 mt-2 font-semibold">Pago único</p>
-            </div>
-
-            <div className="space-y-4 text-white/75">
-              <div className="flex items-center gap-3">
-                <Check className="text-green-400" />
-                Links ilimitados
-              </div>
-
-              <div className="flex items-center gap-3">
-                <Check className="text-green-400" />
-                Diseño totalmente personalizado
-              </div>
-
-              <div className="flex items-center gap-3">
-                <Check className="text-green-400" />
-                Colores y estilo de tu marca
-              </div>
-
-              <div className="flex items-center gap-3">
-                <Check className="text-green-400" />
-                Imagen profesional para tu marca
-              </div>
-
-              <div className="flex items-center gap-3">
-                <Check className="text-green-400" />
-                Atención prioritaria
-              </div>
-            </div>
-          </div>
+      <div className="space-y-4 text-white/75">
+        <div className="flex items-center gap-3">
+          <Check className="text-green-400 shrink-0" />
+          <span>Hasta 5 links personalizados</span>
         </div>
-      </section>
 
+        <div className="flex items-center gap-3">
+          <Check className="text-green-400 shrink-0" />
+          <span>Diseño moderno</span>
+        </div>
+
+        <div className="flex items-center gap-3">
+          <Check className="text-green-400 shrink-0" />
+          <span>Optimizado para celulares</span>
+        </div>
+
+        <div className="flex items-center gap-3">
+          <Check className="text-green-400 shrink-0" />
+          <span>1 actualización mensual incluida</span>
+        </div>
+      </div>
+    </div>
+
+    {/* PLAN PREMIUM */}
+    <div className="bg-gradient-to-b from-purple-500/10 to-pink-500/10 border border-purple-500/30 rounded-3xl p-10 relative overflow-hidden">
+      <div className="absolute top-4 right-4 bg-green-500 text-black px-4 py-1 rounded-full text-sm font-bold">
+        MÁS ELEGIDO
+      </div>
+
+      <div className="mb-6">
+        <h3 className="text-4xl font-black mb-2">Premium</h3>
+
+        <p className="text-white/60">
+          Para marcas y negocios que quieren destacar.
+        </p>
+      </div>
+
+      <div className="mb-8">
+        <div className="flex items-baseline gap-2">
+          <span className="text-6xl font-black">$12.900</span>
+          <span className="text-white/60 text-xl font-semibold">/ mes</span>
+        </div>
+
+        <p className="text-green-400 mt-2 font-semibold">
+          Suscripción mensual · Mantenimiento incluido
+        </p>
+      </div>
+
+      <div className="space-y-4 text-white/75">
+        <div className="flex items-center gap-3">
+          <Check className="text-green-400 shrink-0" />
+          <span>Links ilimitados</span>
+        </div>
+
+        <div className="flex items-center gap-3">
+          <Check className="text-green-400 shrink-0" />
+          <span>Diseño totalmente personalizado</span>
+        </div>
+
+        <div className="flex items-center gap-3">
+          <Check className="text-green-400 shrink-0" />
+          <span>Colores y estilo de tu marca</span>
+        </div>
+
+        <div className="flex items-center gap-3">
+          <Check className="text-green-400 shrink-0" />
+          <span>Imagen profesional para tu marca</span>
+        </div>
+
+        <div className="flex items-center gap-3">
+          <Check className="text-green-400 shrink-0" />
+          <span>Actualizaciones y atención prioritaria</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
       {/* BOTON FLOTANTE */}
       <a
         href="https://wa.me/543513035775"

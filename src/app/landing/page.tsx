@@ -105,7 +105,7 @@ export default function AdminDashboard() {
   className="bg-red-600 hover:bg-red-700 text-white font-black text-xs uppercase px-4 py-2.5 rounded-xl shadow-md transition-all tracking-wider"
 >
   Cerrar Sesión
-</button>
+</button> 
         {/* ENCABEZADO */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-10">
           <div>

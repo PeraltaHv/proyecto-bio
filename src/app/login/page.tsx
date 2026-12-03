@@ -52,7 +52,8 @@ export default function LoginPage() {
               onChange={(e) => setUsername(e.target.value)}
               className="w-full bg-slate-50 p-3 rounded-xl border-2 border-slate-200 outline-none focus:border-blue-600 font-bold"
               placeholder="Tu usuario"
-              required
+              required 
+            
             />
           </div>
 
@@ -73,6 +74,6 @@ export default function LoginPage() {
           INGRESAR AL PANEL
         </button>
       </form>
-    </div>
+    </div> 
   );
 }
