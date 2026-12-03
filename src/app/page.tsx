@@ -152,7 +152,7 @@ export default function Home() {
 
       <div className="mb-8">
         <div className="flex items-baseline gap-2">
-          <span className="text-6xl font-black">$7.900</span>
+          <span className="text-6xl font-black">$4.900</span>
           <span className="text-white/60 text-xl font-semibold">/ mes</span>
         </div>
 
@@ -200,7 +200,7 @@ export default function Home() {
 
       <div className="mb-8">
         <div className="flex items-baseline gap-2">
-          <span className="text-6xl font-black">$12.900</span>
+          <span className="text-6xl font-black">$7.900</span>
           <span className="text-white/60 text-xl font-semibold">/ mes</span>
         </div>
 
